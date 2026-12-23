@@ -1,14 +1,32 @@
-## Olá! Eu sou a Júlia Tavares 👋
+<h1 align="center">Olá, eu sou a Júlia! 👋</h1>
 
-<div>
-  <a href="https://github.com/juliatvrs">
-  <img height="180em" width ="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=juliatvrs&show_icons=true&theme=bear&include_all_commits=true&count_private=true">
-  <img height="180em" width ="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=juliatvrs&layout=compact&langs_count=8&theme=bear">
-</div>
+<h3 align="center">Desenvolvedora Full Stack Júnior</h3>
 
-<div style="display: inline_block" align="center"> <br>
-  <img align="center" alt="Rafa-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Rafa-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-</div>
+<p align="center">
+  <img src="setup.gif" width="100%" alt="Ilustração em pixel art de uma desenvolvedora programando à noite">
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/tavares-julia"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://juliatavaresdev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-7C3AED?style=for-the-badge" alt="Portfólio"></a>
+  <a href="mailto:tavaresmjulia97@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
+
+---
+
+### 👩‍💻 Sobre mim
+
+- 💼 Desenvolvedora full stack júnior, da interface ao banco de dados
+- 🎓 Graduanda em Engenharia da Computação na UEMG
+- 📘 Técnica em Informática para Internet pelo CEFET-MG (atual UFCIMG)
+- ⚙️ No dia a dia: interfaces com React e Next.js, APIs REST com Node.js e dados com Prisma e SQL
+- ✅ Também escrevo testes automatizados e documentação
+- 📍 Divinópolis, Minas Gerais
+
+---
+
+<h3 align="center">🛠️ Tecnologias</h3>
+
+<p align="center">
+  <img src="stack.svg" width="650" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Prisma, MySQL e Git">
+</p>
