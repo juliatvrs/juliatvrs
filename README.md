@@ -14,19 +14,16 @@
 
 ---
 
-### 👩‍💻 Sobre mim
+### Sobre mim
 
-- 💼 Desenvolvedora full stack júnior, da interface ao banco de dados
-- 🎓 Graduanda em Engenharia da Computação na UEMG
-- 📘 Técnica em Informática para Internet pelo CEFET-MG (atual UFCIMG)
-- ⚙️ No dia a dia: interfaces com React e Next.js, APIs REST com Node.js e dados com Prisma e SQL
-- ✅ Também escrevo testes automatizados e documentação
-- 📍 Divinópolis, Minas Gerais
+Sou graduanda em Engenharia da Computação na UEMG e técnica em Informática para Internet pelo CEFET-MG (atual UFCIMG).
+
+Desenvolvo aplicações web da interface ao banco de dados, com React e Next.js no front-end, APIs REST em Node.js e dados com Prisma e SQL. Também escrevo testes automatizados e documentação.
 
 ---
 
-<h3 align="center">🛠️ Tecnologias</h3>
+<h3 align="center">Tecnologias</h3>
 
 <p align="center">
-  <img src="stack.svg" width="650" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Prisma, MySQL e Git">
+  <img src="stack.svg" width="650" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Prisma, MySQL e Git">
 </p>
