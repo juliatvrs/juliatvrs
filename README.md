@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/tavares-julia"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://juliatavaresdev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-7C3AED?style=for-the-badge" alt="Portfólio"></a>
-  <a href="mailto:tavaresmjulia97@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://linkedin.com/in/tavares-julia"><img src="linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://juliatavaresdev.vercel.app"><img src="portfolio.svg" alt="Portfólio"></a>
+  <a href="mailto:tavaresmjulia97@gmail.com"><img src="email.svg" alt="E-mail"></a>
 </p>
 
 ---
